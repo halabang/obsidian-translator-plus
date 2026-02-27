@@ -1,0 +1,11 @@
+{
+	"id": "translator-plus",
+	"name": "Translator+",
+	"version": "1.0.0",
+	"minAppVersion": "0.15.0",
+	"description": "一键翻译 Obsidian 第三方插件，支持本地 Ollama 和 OpenAI API",
+	"author": "Vibe Coder",
+	"authorUrl": "",
+	"fundingUrl": "",
+	"isDesktopOnly": true
+}
